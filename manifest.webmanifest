@@ -1,0 +1,14 @@
+{
+  "name": "Mon arabe",
+  "short_name": "Mon arabe",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "browser",
+  "background_color": "#f2f4f8",
+  "theme_color": "#1c3d8f",
+  "icons": [
+    { "src": "icon-180.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
